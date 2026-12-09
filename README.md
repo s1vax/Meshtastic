@@ -175,6 +175,11 @@ Getting started with Meshtastic is accessible and requires few components. In sh
 
 <br>
 
+### 📌 More information for all of this: [BRC-Mesh-EZINE-1-La-Biblia-de-Meshtastic.pdf](https://github.com/user-attachments/files/36070492/BRC-Mesh-EZINE-1-La-Biblia-de-Meshtastic.pdf)
+
+
+<br>
+
 ## 🛠️ Hardware and Specific Configurations
 
 In the following sections, we will delve into two specific mesh device models, the Heltec T114 v2 and the Seed Xiao nrf52840, detailing their features, advantages, connection diagrams, flashing, and configurations. They will be configured as Personal or Mobile Nodes, with the aim of verifying their functionality and establishing initial communication.
