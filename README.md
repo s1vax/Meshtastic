@@ -667,6 +667,8 @@ Since it does not have a built-in long-range antenna, the use of a U.FL to SMA p
 
 <br>
 
+### More info at: https://github.com/s1vax/MeshPad
+
 ### What is this project?
 
 MeshPad es un proyecto el cual consiste en un nodo meshtastic (XIAO nRF52840) con un macropad integrado (9 switches, 1 encoder y 1 oled), y todo esto, orquestado por una Raspberry Pi Zero 2 W. 
